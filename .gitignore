@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+.env
+.env.*
+!.env.example
+runtime/
+runtime_*/
+data/
+models/
+*.zip
+*.7z
+*.rar
+*.parquet
+*.jsonl
+*.csv
+!docs/**/*.csv
+!docs/**/*.jsonl

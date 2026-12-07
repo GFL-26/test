@@ -1,0 +1,6 @@
+# 运行依赖（CPU 环境即可，无需 GPU / 模型权重 / 网络）
+numpy>=1.26
+pandas>=2.1
+pyarrow>=15.0
+polars==2.2.0
+great-expectations==1.25.0

@@ -1,0 +1,6 @@
+# clean-v2 pipeline dependencies
+polars==2.2.0
+pandas>=3.1,<4
+numpy>=2.5,<3
+pyarrow>=26,<27
+great-expectations==1.25.0
